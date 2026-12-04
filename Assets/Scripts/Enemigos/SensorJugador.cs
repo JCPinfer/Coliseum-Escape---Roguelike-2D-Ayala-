@@ -1,3 +1,5 @@
+using System;
+using System.Collections;
 using UnityEngine;
 
 public class SensorJugador : MonoBehaviour
@@ -25,6 +27,7 @@ public class SensorJugador : MonoBehaviour
     public bool ATiro { get; private set; }
 
     private Coroutine vigilancia; // para poder pararla.
+    private VidaController vidaJugador;     // Para saber si el jugador sigue vivo.
 
     private void OnEnable()
     {
@@ -49,7 +52,11 @@ public class SensorJugador : MonoBehaviour
             if (Jugador == null)   // Si aún no tenemos jugador, lo buscamos por su etiqueta.
             {
                 GameObject objeto = GameObject.FindWithTag("Player");
-                if (objeto != null) Jugador = objeto.transform;
+                if (objeto != null)
+                {
+                    Jugador = objeto.transform;                  // Guardamos dónde está.
+                    vidaJugador = objeto.GetComponent<VidaController>();   // Y su componente de vida.
+                }
             }
 
             Comprobar();           // Miramos distancias y avisamos si algo cambió.
@@ -61,8 +68,8 @@ public class SensorJugador : MonoBehaviour
         // Sin jugador, la distancia es "infinita".
         float distancia = float.PositiveInfinity;
 
-        // Solo si tenemos jugador...
-        if (Jugador != null)
+        // Solo si tenemos jugador y no está muerto...
+        if (Jugador != null && (vidaJugador == null || !vidaJugador.EstaMuerto))
         {
             // ...cambiamos el valor por la distancia real entre el enemigo y él.
             distancia = Vector2.Distance(transform.position, Jugador.position);
