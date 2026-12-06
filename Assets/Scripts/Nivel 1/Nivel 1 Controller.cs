@@ -10,20 +10,11 @@ public class Nivel1Controller : MonoBehaviour
     [SerializeField] GameObject llave1;
     [SerializeField] GameObject llave2;
     
-    Collider2D colLlave1;
-    Collider2D colLlave2;
-
     [Header("Salida")]
     [SerializeField] GameObject salida;
     [Header("PuertasSFX")]
     [SerializeField] AudioClip clipPuertaAbierta;
     [SerializeField] AudioSource sourcePuertaAbierta;
-
-    void Awake()
-    {
-        colLlave1 = llave1.GetComponent<Collider2D>();
-        colLlave2 = llave2.GetComponent<Collider2D>();
-    }
 
     void FixedUpdate()
     {
@@ -43,6 +34,7 @@ public class Nivel1Controller : MonoBehaviour
 
         if (PlayerTocaObjeto(salida))
         {
+            Debug.Log("JugadorTocaSalida");
             SceneManager.LoadScene("Nivel2");
         }
 
