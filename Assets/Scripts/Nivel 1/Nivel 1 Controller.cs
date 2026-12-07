@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Nivel1Controller : MonoBehaviour
 {
@@ -8,17 +9,41 @@ public class Nivel1Controller : MonoBehaviour
     [SerializeField] GameObject puerta2;
     [SerializeField] GameObject llave1;
     [SerializeField] GameObject llave2;
-
+    
     [Header("Salida")]
     [SerializeField] GameObject salida;
+    [Header("PuertasSFX")]
+    [SerializeField] AudioClip clipPuertaAbierta;
+    [SerializeField] AudioSource sourcePuertaAbierta;
 
     void FixedUpdate()
     {
-        
+        if (llave1.activeSelf && PlayerTocaObjeto(llave1) )
+        {
+            llave1.SetActive(false);
+            sourcePuertaAbierta.PlayOneShot(clipPuertaAbierta);
+            puerta1.SetActive(false);
+        }
+
+        if (llave2.activeSelf && PlayerTocaObjeto(llave2) )
+        {
+            llave2.SetActive(false);
+            sourcePuertaAbierta.PlayOneShot(clipPuertaAbierta);
+            puerta2.SetActive(false);
+        }
+
+        if (PlayerTocaObjeto(salida))
+        {
+            Debug.Log("JugadorTocaSalida");
+            SceneManager.LoadScene("Nivel2");
+        }
+
+
     }
 
-    private void OlisionTrigger2D(Collision2D collision)
+    bool PlayerTocaObjeto(GameObject obj)
     {
-          
+        Collider2D col = Physics2D.OverlapCircle(obj.transform.position, 0.5f);
+        return col != null && col.CompareTag("Player");
     }
 }
