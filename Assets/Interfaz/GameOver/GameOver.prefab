@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 5843692750046593187}
   - component: {fileID: 1670100746209643149}
   - component: {fileID: 2504652011675966431}
+  - component: {fileID: 8508078612860490938}
   m_Layer: 5
   m_Name: MensajeAtrapado
   m_TagString: Untagged
@@ -137,6 +138,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &8508078612860490938
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1812745128479360378}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be26b47c2873cf14fb15709c3784a99f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EfectoMaquinaEscribir
+  retraso: 0.5
+  segundosPorLetra: 0.06
 --- !u!1 &2862618073585406366
 GameObject:
   m_ObjectHideFlags: 0
@@ -148,6 +163,7 @@ GameObject:
   - component: {fileID: 3836008517096380789}
   - component: {fileID: 8022336310007503627}
   - component: {fileID: 9094039150687422062}
+  - component: {fileID: 5810036031647166429}
   m_Layer: 5
   m_Name: MensajeGameOver
   m_TagString: Untagged
@@ -274,6 +290,20 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &5810036031647166429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2862618073585406366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be26b47c2873cf14fb15709c3784a99f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EfectoMaquinaEscribir
+  retraso: 0
+  segundosPorLetra: 0.06
 --- !u!1 &2888831960389118497
 GameObject:
   m_ObjectHideFlags: 0

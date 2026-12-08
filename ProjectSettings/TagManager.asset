@@ -54,6 +54,9 @@ TagManager:
   - name: Entidades
     uniqueID: 1583758955
     locked: 0
+  - name: Personajes
+    uniqueID: 2386659285
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []
