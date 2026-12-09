@@ -31,14 +31,14 @@ public class Nivel1Controller : MonoBehaviour
             sourcePuertaAbierta.PlayOneShot(clipPuertaAbierta);
             puerta2.SetActive(false);
         }
-
+/*
         if (PlayerTocaObjeto(salida))
         {
             Debug.Log("JugadorTocaSalida");
             SceneManager.LoadScene("Nivel2");
         }
 
-
+*/
     }
 
     bool PlayerTocaObjeto(GameObject obj)
