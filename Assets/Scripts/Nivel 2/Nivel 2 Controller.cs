@@ -16,6 +16,18 @@ public class Nivel2Controller : MonoBehaviour
     [SerializeField] AudioClip clipPuertaAbierta;
     [SerializeField] AudioSource sourcePuertaAbierta;
 
+    [Header("Jefe")]
+    [SerializeField] GameObject jefe;
+    [SerializeField] GameObject triggerJefe;
+    
+    [SerializeField] AudioClip clipMusicaJefe;
+    [SerializeField] AudioSource sourceMusicaJefe;
+
+    void Start()
+    {
+        jefe.SetActive(false);
+    }
+
     void FixedUpdate()
     {
         if (llave1.activeSelf && PlayerTocaObjeto(llave1) )
@@ -37,6 +49,16 @@ public class Nivel2Controller : MonoBehaviour
             llaveBoss.SetActive(false);
             sourcePuertaAbierta.PlayOneShot(clipPuertaAbierta);
             puertaBoss.SetActive(false);
+        }
+
+        if (triggerJefe.activeSelf && PlayerTocaObjeto(triggerJefe))
+        {
+            triggerJefe.SetActive(false);
+            
+            sourceMusicaJefe.Stop();
+            sourceMusicaJefe.PlayOneShot(clipMusicaJefe);
+            jefe.SetActive(true);
+            puertaBoss.SetActive(true);
         }
 
     }
