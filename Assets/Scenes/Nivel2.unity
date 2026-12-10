@@ -5868,7 +5868,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 15
+  orthographic size: 5
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -5893,7 +5893,7 @@ Transform:
   m_GameObject: {fileID: 946573530}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.49, y: 1.13, z: -10}
+  m_LocalPosition: {x: 0.73, y: -0.01, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7453,7 +7453,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.5
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -9392,7 +9392,7 @@ MonoBehaviour:
   llave1: {fileID: 1802183467}
   llave2: {fileID: 653222246}
   llaveBoss: {fileID: 645805199}
-  clipPuertaAbierta: {fileID: 8300000, guid: c2334cb4f72b2684180a276b500c3e11, type: 3}
+  clipPuertaAbierta: {fileID: 8300000, guid: 1a689dd65b1fdb040b2892d360b580cb, type: 3}
   sourcePuertaAbierta: {fileID: 1328243480}
   jefe: {fileID: 1548939342}
   triggerJefe: {fileID: 1071573458}
@@ -128299,16 +128299,28 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 4320612897537978586, guid: eed737ea1fe4b694d844bfd13a424dac, type: 3}
+      propertyPath: Lens.OrthographicSize
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4320612897537978586, guid: eed737ea1fe4b694d844bfd13a424dac, type: 3}
       propertyPath: Target.TrackingTarget
       value: 
       objectReference: {fileID: 975244154}
+    - target: {fileID: 6254733874825991291, guid: eed737ea1fe4b694d844bfd13a424dac, type: 3}
+      propertyPath: TargetOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6254733874825991291, guid: eed737ea1fe4b694d844bfd13a424dac, type: 3}
+      propertyPath: TargetOffset.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6614803635506730079, guid: eed737ea1fe4b694d844bfd13a424dac, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.49
+      value: 0.73
       objectReference: {fileID: 0}
     - target: {fileID: 6614803635506730079, guid: eed737ea1fe4b694d844bfd13a424dac, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.13
+      value: -0.01
       objectReference: {fileID: 0}
     - target: {fileID: 6614803635506730079, guid: eed737ea1fe4b694d844bfd13a424dac, type: 3}
       propertyPath: m_LocalPosition.z
