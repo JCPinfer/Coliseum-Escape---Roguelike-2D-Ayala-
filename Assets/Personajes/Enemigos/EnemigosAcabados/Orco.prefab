@@ -219,7 +219,7 @@ MonoBehaviour:
   radioPatrulla: 3
   esperaEnPunto: 1.5
   tiempoMaximoPaseo: 4
-  danio: 10
+  danio: 15
   tiempoEntreAtaques: 1.2
   duracionAtaque: 0.6
   duracionHerido: 0.4
@@ -253,4 +253,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8bf4e6f0091f1d24ab8b0617eb5bdd08, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VidaController
-  vidaMaxima: 100
+  vidaMaxima: 80
