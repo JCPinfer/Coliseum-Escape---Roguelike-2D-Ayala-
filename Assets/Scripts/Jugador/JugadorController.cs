@@ -8,6 +8,7 @@ public class JugadorController : MonoBehaviour
     [SerializeField] private InputActionProperty moveAction;
     [SerializeField] private InputActionProperty ataqueBasico1;
     [SerializeField] private InputActionProperty ataqueBasico2;
+    [SerializeField] private InputActionProperty interactuarAction;
     [SerializeField] private float velocidad = 5f;
     [SerializeField] private int danioAtaque1 = 10;
     [SerializeField] private int danioAtaque2 = 20;
@@ -42,6 +43,7 @@ public class JugadorController : MonoBehaviour
         moveAction.action.Enable();
         ataqueBasico1.action.Enable();
         ataqueBasico2.action.Enable();
+        interactuarAction.action.Enable();
 
         moveAction.action.performed += AlMover;   // La dirección cambia.
         moveAction.action.canceled += AlMover;    // Se sueltan los controles.
@@ -49,6 +51,7 @@ public class JugadorController : MonoBehaviour
         ataqueBasico2.action.performed += AtacarBasico2;
         vida.Danado += AlRecibirDanio;
         vida.Muerto += AlMorir;
+        interactuarAction.action.performed += Interactuar;
     }
 
     private void OnDisable()             // Lo contrario de OnEnable.
@@ -59,10 +62,12 @@ public class JugadorController : MonoBehaviour
         ataqueBasico2.action.performed -= AtacarBasico2;
         vida.Danado -= AlRecibirDanio;
         vida.Muerto -= AlMorir;
+        interactuarAction.action.performed -= Interactuar;
 
         moveAction.action.Disable();
         ataqueBasico1.action.Disable();
         ataqueBasico2.action.Disable();
+        interactuarAction.action.Disable();
 
         StopAllCoroutines();             // Cancela bloqueos pendientes.
         ocupado = false;
@@ -98,6 +103,11 @@ public class JugadorController : MonoBehaviour
     private void AtacarBasico2(InputAction.CallbackContext context)
     {
         Atacar("ataque2", danioAtaque2, duracionAtaque2);
+    }
+
+    private void Interactuar(InputAction.CallbackContext context)
+    {
+        Debug.Log("Interactuaste");
     }
 
     private void Atacar(string parametro, int danio, float duracion)
