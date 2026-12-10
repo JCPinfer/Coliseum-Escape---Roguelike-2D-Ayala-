@@ -2081,6 +2081,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 267798484196552059, guid: adbbf2408c4a3f34380435dff2d2e0df, type: 3}
+      propertyPath: objetivos.m_Bits
+      value: 64
+      objectReference: {fileID: 0}
     - target: {fileID: 795832372647213252, guid: adbbf2408c4a3f34380435dff2d2e0df, type: 3}
       propertyPath: vidaMaxima
       value: 150
@@ -2113,6 +2117,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Jefe
       objectReference: {fileID: 0}
+    - target: {fileID: 5378144483552240860, guid: adbbf2408c4a3f34380435dff2d2e0df, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 5378144483552240860, guid: adbbf2408c4a3f34380435dff2d2e0df, type: 3}
+      propertyPath: m_TagString
+      value: Enemy
+      objectReference: {fileID: 0}
     - target: {fileID: 6116189406289069409, guid: adbbf2408c4a3f34380435dff2d2e0df, type: 3}
       propertyPath: m_LocalScale.x
       value: 5
@@ -2127,11 +2139,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6116189406289069409, guid: adbbf2408c4a3f34380435dff2d2e0df, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.01
+      value: 0.42
       objectReference: {fileID: 0}
     - target: {fileID: 6116189406289069409, guid: adbbf2408c4a3f34380435dff2d2e0df, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -33.14
+      value: -36.24
       objectReference: {fileID: 0}
     - target: {fileID: 6116189406289069409, guid: adbbf2408c4a3f34380435dff2d2e0df, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2163,6 +2175,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6116189406289069409, guid: adbbf2408c4a3f34380435dff2d2e0df, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9124545023642452758, guid: adbbf2408c4a3f34380435dff2d2e0df, type: 3}
+      propertyPath: m_FlipX
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9124545023642452758, guid: adbbf2408c4a3f34380435dff2d2e0df, type: 3}
@@ -6219,6 +6235,84 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2593091624470669234, guid: 072618caa14f67b40acd49ec459e3e24, type: 3}
   m_PrefabInstance: {fileID: 1190478664}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1071573458
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1071573460}
+  - component: {fileID: 1071573459}
+  m_Layer: 0
+  m_Name: JefeTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!61 &1071573459
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1071573458}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.5, y: -0.5}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 8, y: 2}
+  m_EdgeRadius: 0
+--- !u!4 &1071573460
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1071573458}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.29, y: -26.48, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1088603856
 GameObject:
   m_ObjectHideFlags: 0
@@ -8456,6 +8550,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 513717493}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1548939342 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5378144483552240860, guid: adbbf2408c4a3f34380435dff2d2e0df, type: 3}
+  m_PrefabInstance: {fileID: 331745353}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1561044849
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9295,6 +9394,10 @@ MonoBehaviour:
   llaveBoss: {fileID: 645805199}
   clipPuertaAbierta: {fileID: 8300000, guid: c2334cb4f72b2684180a276b500c3e11, type: 3}
   sourcePuertaAbierta: {fileID: 1328243480}
+  jefe: {fileID: 1548939342}
+  triggerJefe: {fileID: 1071573458}
+  clipMusicaJefe: {fileID: 8300000, guid: 06f4801cb215f8248854839a5a7a8109, type: 3}
+  sourceMusicaJefe: {fileID: 36776220}
 --- !u!1001 &1727088781
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9389,7 +9492,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5093247243676151322, guid: 37812b24758538040b2a67f856280041, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -128265,3 +128368,4 @@ SceneRoots:
   - {fileID: 1328243481}
   - {fileID: 36776221}
   - {fileID: 331745353}
+  - {fileID: 1071573460}
