@@ -60,7 +60,6 @@ public class Nivel2Controller : MonoBehaviour
             jefe.SetActive(true);
             puertaBoss.SetActive(true);
         }
-
     }
 
     bool PlayerTocaObjeto(GameObject obj)
