@@ -28,6 +28,8 @@ public class EnemigoController : MonoBehaviour
     private Rigidbody2D rb;
     private Animator animator;
     private SpriteRenderer spriteRenderer;
+    private Collider2D cuerpo;
+    private Vector2 offsetOriginal;
     private SensorJugador sensor;
 
     private VidaController vida;
@@ -46,7 +48,9 @@ public class EnemigoController : MonoBehaviour
         sensor = GetComponent<SensorJugador>();
         vida = GetComponent<VidaController>();
         golpe = GetComponent<GolpeController>();
+        cuerpo = GetComponent<Collider2D>();
         puntoInicial = transform.position;
+        offsetOriginal = cuerpo.offset;
     }
 
     private void OnEnable()
@@ -219,8 +223,17 @@ public class EnemigoController : MonoBehaviour
     }
 
     private void MirarHacia(float x)
-    {
-        if (x > 0.01f) spriteRenderer.flipX = false;
-        else if (x < -0.01f) spriteRenderer.flipX = true;
-    }
+{
+    if (x > 0.01f) Orientar(false);          // Mira a la derecha.
+    else if (x < -0.01f) Orientar(true);     // Mira a la izquierda.
+}
+
+    private void Orientar(bool izquierda)
+{
+    spriteRenderer.flipX = izquierda;        // Voltea el dibujo.
+
+    Vector2 offset = offsetOriginal;         // Copia del desplazamiento original.
+    if (izquierda) offset.x = -offset.x;     // Si mira a la izquierda, se invierte en X.
+    cuerpo.offset = offset;                  // Aplica el desplazamiento al collider.
+}
 }
