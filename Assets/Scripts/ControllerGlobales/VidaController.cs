@@ -29,4 +29,15 @@ public class VidaController : MonoBehaviour
         if (EstaMuerto) Muerto?.Invoke();                    // ?. = avisa solo si alguien escucha. El ?. evita errores si nadie está apuntado.
         else Danado?.Invoke();
     }
+
+    public bool Curar(int cantidad)
+    {
+        if (EstaMuerto || cantidad <= 0) return false;
+        if (VidaActual >= vidaMaxima) return false;               // Vida llena: no cura y avisa con false.
+
+        VidaActual = Mathf.Min(VidaActual + cantidad, vidaMaxima); // Suma sin pasar de la vida máxima.
+        Debug.Log($"{name}: {VidaActual}/{vidaMaxima}", this);
+        VidaCambiada?.Invoke(VidaActual, vidaMaxima);              // La barra de vida se actualiza sola.
+        return true;
+    }
 }

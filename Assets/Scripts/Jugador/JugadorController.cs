@@ -27,6 +27,8 @@ public class JugadorController : MonoBehaviour
     private Coroutine bloqueo;           // Corrutina que mantiene ocupado al jugador.
     private bool ocupado;                // True mientras ataca o está herido.
     private int danioActual;             // Daño del ataque en curso.
+
+    private InteractuarController interactuar;
     #endregion
 
     private void Awake()                 // Guardamos referencias.
@@ -36,6 +38,8 @@ public class JugadorController : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         vida = GetComponent<VidaController>();
         golpe = GetComponent<GolpeController>();
+
+        interactuar = GetComponent<InteractuarController>();
     }
 
     private void OnEnable()              // Activa controles y se apunta a eventos.
@@ -108,6 +112,9 @@ public class JugadorController : MonoBehaviour
     private void Interactuar(InputAction.CallbackContext context)
     {
         Debug.Log("Interactuaste");
+
+        if (ocupado) return;                 // No interactúa mientras ataca o está herido.
+        interactuar.Interactuar();
     }
 
     private void Atacar(string parametro, int danio, float duracion)

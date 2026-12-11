@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 4424786241517511715}
   - component: {fileID: 1324379887140671614}
   - component: {fileID: 1308655314890663817}
+  - component: {fileID: 1575918644462621287}
   m_Layer: 6
   m_Name: Soldado
   m_TagString: Player
@@ -31,7 +32,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 346285824717688088}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -1.49, y: -0.81, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
@@ -245,6 +246,19 @@ MonoBehaviour:
       m_Flags: 0
       m_Priority: 0
     m_Reference: {fileID: 6958109474417049410, guid: cb9c951ef4457f140ad3b182838985f3, type: 3}
+  interactuarAction:
+    m_UseReference: 1
+    m_Action:
+      m_Name: Interactuar
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: 17e1ee39-4faa-46b7-95a2-e7fb616bfc0d
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+      m_Priority: 0
+    m_Reference: {fileID: -2641586977617540366, guid: cb9c951ef4457f140ad3b182838985f3, type: 3}
   velocidad: 5
   danioAtaque1: 10
   danioAtaque2: 20
@@ -281,6 +295,23 @@ MonoBehaviour:
     m_Bits: 128
   desplazamiento: {x: 0.4, y: 0}
   radio: 0.8
+--- !u!114 &1575918644462621287
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 346285824717688088}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b571974853b2404bafc5e6c7bec9923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractuarController
+  interactuables:
+    serializedVersion: 2
+    m_Bits: 256
+  desplazamiento: {x: 0.4, y: 0}
+  radio: 0.6
 --- !u!1 &5955342106310437085
 GameObject:
   m_ObjectHideFlags: 0
