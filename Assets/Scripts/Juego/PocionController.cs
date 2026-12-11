@@ -2,15 +2,32 @@ using UnityEngine;
 
 public class PocionController : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [Header("Curación")]
+    [SerializeField] private int cantidadCura = 25;
+    [SerializeField] private float radioDeteccion = 0.5f;
+
+    void FixedUpdate()
     {
-        
+        VidaController vidaJugador = BuscarJugador();
+        if (vidaJugador == null) return;
+
+        if (!vidaJugador.Curar(cantidadCura)) return;    // Vida llena: la poción se queda en el mapa.
+
+        gameObject.SetActive(false); // Despawn completo, igual que las llaves.
     }
 
-    // Update is called once per frame
-    void Update()
+    // Devuelve el VidaController del jugador si lo está tocando; si no, null.
+    private VidaController BuscarJugador()
     {
-        
+        Collider2D[] cols = Physics2D.OverlapCircleAll(transform.position, radioDeteccion);
+
+        foreach (Collider2D col in cols)
+        {
+            if (!col.CompareTag("Player")) continue;      // Solo el jugador, ningún enemigo.
+
+            VidaController vida = col.GetComponentInParent<VidaController>();
+            if (vida != null && !vida.EstaMuerto) return vida;
+        }
+        return null;
     }
 }
