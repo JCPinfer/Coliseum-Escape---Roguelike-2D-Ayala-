@@ -26,6 +26,9 @@ public class JugadorController : MonoBehaviour
     [SerializeField] private GameObject efectoAtaque2;   // Prefab con SpriteRenderer + Animator.
     [SerializeField] private float duracionEfectoAtaque2 = 0.7f;   // Igual que el clip del efecto.
 
+
+    public event System.Action<float> Ataque2Usado;
+
     #endregion
 
     #region Variables
@@ -126,7 +129,8 @@ public class JugadorController : MonoBehaviour
 
         // Atacar devuelve true solo si el ataque ha empezado de verdad.
         if (Atacar("ataque2", danioAtaque2, duracionAtaque2, true))
-            siguienteAtaque2 = Time.time + cooldownAtaque2;          
+            siguienteAtaque2 = Time.time + cooldownAtaque2;        
+            Ataque2Usado?.Invoke(cooldownAtaque2);   
     }
 
     private void Interactuar(InputAction.CallbackContext context)
