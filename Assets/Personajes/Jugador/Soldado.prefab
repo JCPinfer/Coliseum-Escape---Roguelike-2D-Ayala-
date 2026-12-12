@@ -270,6 +270,8 @@ MonoBehaviour:
   desplazamientoAtaque2: {x: 0.8, y: 0}
   radioAtaque2: 1.2
   cooldownAtaque2: 3
+  efectoAtaque2: {fileID: 2281339970059711983, guid: a8569752020ee4b4bb7fe1d0acd86e03, type: 3}
+  duracionEfectoAtaque2: 0.4
 --- !u!114 &1324379887140671614
 MonoBehaviour:
   m_ObjectHideFlags: 0

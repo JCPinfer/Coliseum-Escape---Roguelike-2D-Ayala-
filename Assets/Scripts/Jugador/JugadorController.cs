@@ -22,6 +22,10 @@ public class JugadorController : MonoBehaviour
     [SerializeField] private float radioAtaque2 = 1.6f;                      // Tamaño del golpe.
     [SerializeField] private float cooldownAtaque2 = 3f;                     // Segundos hasta poder repetirlo.
 
+    //Animaciones ataque 2
+    [SerializeField] private GameObject efectoAtaque2;   // Prefab con SpriteRenderer + Animator.
+    [SerializeField] private float duracionEfectoAtaque2 = 0.7f;   // Igual que el clip del efecto.
+
     #endregion
 
     #region Variables
@@ -147,10 +151,37 @@ public class JugadorController : MonoBehaviour
     // Lo llaman los Animation Events de Attack01 y Attack02.
     public void EventoGolpe()
     {
-        if (!enabled) return;                   // Muerto no pega.
+        if (!enabled) return;
 
-        if (ataque2Activo) golpe.AplicarDanio(danioActual, desplazamientoAtaque2, radioAtaque2);
-        else golpe.AplicarDanio(danioActual);   // Golpe normal.
+        if (ataque2Activo)
+        {
+            golpe.AplicarDanio(danioActual, desplazamientoAtaque2, radioAtaque2);
+            LanzarEfectoAtaque2();
+        }
+        else golpe.AplicarDanio(danioActual);
+    }
+    private void LanzarEfectoAtaque2()
+    {
+        if (efectoAtaque2 == null) return;
+
+        bool mirandoIzquierda = spriteRenderer.flipX;
+        Vector2 desplazamiento = ObtenerDesplazamientoAtaque2();
+
+        Vector3 posicion = transform.position + (Vector3)desplazamiento;
+        GameObject efecto = Instantiate(efectoAtaque2, posicion, Quaternion.identity);
+
+        SpriteRenderer efectoSprite = efecto.GetComponent<SpriteRenderer>();
+        if (efectoSprite != null) efectoSprite.flipX = mirandoIzquierda;   // Voltea el efecto.
+
+        Destroy(efecto, duracionEfectoAtaque2);
+    }
+
+    // Devuelve el desplazamiento del golpe invertido en X si el jugador mira a la izquierda.
+    private Vector2 ObtenerDesplazamientoAtaque2()
+    {
+        Vector2 desplazamiento = desplazamientoAtaque2;
+        if (spriteRenderer.flipX) desplazamiento.x = -desplazamiento.x;
+        return desplazamiento;
     }
 
     private IEnumerator Bloquear(float duracion)
