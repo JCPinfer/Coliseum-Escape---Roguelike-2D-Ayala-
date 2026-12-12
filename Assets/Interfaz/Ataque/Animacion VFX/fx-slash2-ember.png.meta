@@ -1,0 +1,2108 @@
+fileFormatVersion: 2
+guid: b82377f9daeea6c4d8524eb4354b716c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6981282069896829655
+    second: fx-slash2-ember_0
+  - first:
+      213: -8405336592411824573
+    second: fx-slash2-ember_1
+  - first:
+      213: 2801326400429111421
+    second: fx-slash2-ember_2
+  - first:
+      213: 4475163043918560269
+    second: fx-slash2-ember_3
+  - first:
+      213: -5363915182020451845
+    second: fx-slash2-ember_4
+  - first:
+      213: 5591544631994991823
+    second: fx-slash2-ember_5
+  - first:
+      213: -7987608839307037355
+    second: fx-slash2-ember_6
+  - first:
+      213: 2979037478711749482
+    second: fx-slash2-ember_7
+  - first:
+      213: 7600598307506570870
+    second: fx-slash2-ember_8
+  - first:
+      213: -4706993384031259069
+    second: fx-slash2-ember_9
+  - first:
+      213: -8166602867056212245
+    second: fx-slash2-ember_10
+  - first:
+      213: -344720275486409810
+    second: fx-slash2-ember_11
+  - first:
+      213: 9117954705072368594
+    second: fx-slash2-ember_12
+  - first:
+      213: 6591766898053304589
+    second: fx-slash2-ember_13
+  - first:
+      213: -732925634408334927
+    second: fx-slash2-ember_14
+  - first:
+      213: 4331879337527274107
+    second: fx-slash2-ember_15
+  - first:
+      213: 7174227622555068097
+    second: fx-slash2-ember_16
+  - first:
+      213: -3913179197169043387
+    second: fx-slash2-ember_17
+  - first:
+      213: -1661714994602242536
+    second: fx-slash2-ember_18
+  - first:
+      213: 6498437373554087724
+    second: fx-slash2-ember_19
+  - first:
+      213: -5464541540243941704
+    second: fx-slash2-ember_20
+  - first:
+      213: 4545522425561889784
+    second: fx-slash2-ember_21
+  - first:
+      213: -263357120335339517
+    second: fx-slash2-ember_22
+  - first:
+      213: 4303688951009069045
+    second: fx-slash2-ember_23
+  - first:
+      213: -5484411905902102459
+    second: fx-slash2-ember_24
+  - first:
+      213: 4545569398027880659
+    second: fx-slash2-ember_25
+  - first:
+      213: 7465956252535267831
+    second: fx-slash2-ember_26
+  - first:
+      213: 5796828036156863326
+    second: fx-slash2-ember_27
+  - first:
+      213: -2388146539900830499
+    second: fx-slash2-ember_28
+  - first:
+      213: 1174717698408331449
+    second: fx-slash2-ember_29
+  - first:
+      213: -8837763713821391676
+    second: fx-slash2-ember_30
+  - first:
+      213: -7972230927388904008
+    second: fx-slash2-ember_31
+  - first:
+      213: 2958328450407513406
+    second: fx-slash2-ember_32
+  - first:
+      213: 3328616248876461737
+    second: fx-slash2-ember_33
+  - first:
+      213: 5332537084594800471
+    second: fx-slash2-ember_34
+  - first:
+      213: 1014976583035724540
+    second: fx-slash2-ember_35
+  - first:
+      213: -7258153330206539485
+    second: fx-slash2-ember_36
+  - first:
+      213: 310335516416579521
+    second: fx-slash2-ember_37
+  - first:
+      213: 7205327464100810899
+    second: fx-slash2-ember_38
+  - first:
+      213: 7382932365109508741
+    second: fx-slash2-ember_39
+  - first:
+      213: 8637040702677414522
+    second: fx-slash2-ember_40
+  - first:
+      213: -4705103597545060098
+    second: fx-slash2-ember_41
+  - first:
+      213: 6872883747314383513
+    second: fx-slash2-ember_42
+  - first:
+      213: 3432136512025355941
+    second: fx-slash2-ember_43
+  - first:
+      213: -6588968710648347865
+    second: fx-slash2-ember_44
+  - first:
+      213: 6589714046501097038
+    second: fx-slash2-ember_45
+  - first:
+      213: 4881978398478737549
+    second: fx-slash2-ember_46
+  - first:
+      213: -5387522415770082023
+    second: fx-slash2-ember_47
+  - first:
+      213: 1902961358208573125
+    second: fx-slash2-ember_48
+  - first:
+      213: -5517397934947168815
+    second: fx-slash2-ember_49
+  - first:
+      213: -4120877418662610760
+    second: fx-slash2-ember_50
+  - first:
+      213: 1369903173446748109
+    second: fx-slash2-ember_51
+  - first:
+      213: -7016209696821809658
+    second: fx-slash2-ember_52
+  - first:
+      213: -7787185719446952909
+    second: fx-slash2-ember_53
+  - first:
+      213: -1553116853487202219
+    second: fx-slash2-ember_54
+  - first:
+      213: 5924082415544081713
+    second: fx-slash2-ember_55
+  - first:
+      213: 3361572980365398473
+    second: fx-slash2-ember_56
+  - first:
+      213: -8995538784886770880
+    second: fx-slash2-ember_57
+  - first:
+      213: 2345394859972767806
+    second: fx-slash2-ember_58
+  - first:
+      213: 7421372453929062495
+    second: fx-slash2-ember_59
+  - first:
+      213: -3388619424495153658
+    second: fx-slash2-ember_60
+  - first:
+      213: 350761047118895344
+    second: fx-slash2-ember_61
+  - first:
+      213: -6603342637417473545
+    second: fx-slash2-ember_62
+  - first:
+      213: 8902210945826588965
+    second: fx-slash2-ember_63
+  - first:
+      213: 5927610305578282791
+    second: fx-slash2-ember_64
+  - first:
+      213: -5956653798506687909
+    second: fx-slash2-ember_65
+  - first:
+      213: -7265481346925483848
+    second: fx-slash2-ember_66
+  - first:
+      213: -4178653145667223568
+    second: fx-slash2-ember_67
+  - first:
+      213: 2958404685785374051
+    second: fx-slash2-ember_68
+  - first:
+      213: -5737106534635235235
+    second: fx-slash2-ember_69
+  - first:
+      213: -1451689901938542998
+    second: fx-slash2-ember_70
+  - first:
+      213: 4595446361509033037
+    second: fx-slash2-ember_71
+  - first:
+      213: 3536256000941294410
+    second: fx-slash2-ember_72
+  - first:
+      213: -6029091703030174390
+    second: fx-slash2-ember_73
+  - first:
+      213: -2302614922498997130
+    second: fx-slash2-ember_74
+  - first:
+      213: -1305468970646212939
+    second: fx-slash2-ember_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fx-slash2-ember_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 535
+        width: 69
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925eef222f08d1f90800000000000000
+      internalID: -6981282069896829655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 525
+        width: 77
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e63bf07ee3a5b80800000000000000
+      internalID: -8405336592411824573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_2
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 522
+        width: 77
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d783085e48f40e620800000000000000
+      internalID: 2801326400429111421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_3
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 522
+        width: 76
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0cb8b8f319fa1e30800000000000000
+      internalID: 4475163043918560269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_4
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 522
+        width: 73
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1a85aaf8b8f85b0800000000000000
+      internalID: -5363915182020451845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_5
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 522
+        width: 56
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4cdcfa738299d40800000000000000
+      internalID: 5591544631994991823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_6
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 522
+        width: 31
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5557550b410562190800000000000000
+      internalID: -7987608839307037355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_7
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 522
+        width: 11
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b6033adcaa75920800000000000000
+      internalID: 2979037478711749482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_8
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 467
+        width: 51
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6764d5714efba7960800000000000000
+      internalID: 7600598307506570870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_9
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 452
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346f3b8b4766daeb0800000000000000
+      internalID: -4706993384031259069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_10
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 451
+        width: 54
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be68d6ff5f56aae80800000000000000
+      internalID: -8166602867056212245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_11
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 451
+        width: 45
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eabf1c06cbe473bf0800000000000000
+      internalID: -344720275486409810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_12
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 451
+        width: 36
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dba0f9ce7b798e70800000000000000
+      internalID: 9117954705072368594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_13
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 451
+        width: 21
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0155a0b119aa7b50800000000000000
+      internalID: 6591766898053304589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_14
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 451
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9305ac40024d5f0800000000000000
+      internalID: -732925634408334927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_15
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 408
+        width: 53
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7aea236e4ded1c30800000000000000
+      internalID: 4331879337527274107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_16
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 406
+        width: 77
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6a034130aff8360800000000000000
+      internalID: 7174227622555068097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_17
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 406
+        width: 65
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5487a4ac04891b9c0800000000000000
+      internalID: -3913179197169043387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_18
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 406
+        width: 53
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e0bcc340760f8e0800000000000000
+      internalID: -1661714994602242536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_19
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 407
+        width: 41
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2750dd6c561f2a50800000000000000
+      internalID: 6498437373554087724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_20
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 408
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6d469eb6c0a24b0800000000000000
+      internalID: -5464541540243941704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_21
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 410
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb30361090f41f30800000000000000
+      internalID: 4545522425561889784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_22
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 344
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300a759281e585cf0800000000000000
+      internalID: -263357120335339517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_23
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 330
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f74bac8c46c9bb30800000000000000
+      internalID: 4303688951009069045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_24
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 325
+        width: 53
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54838c2ed6473e3b0800000000000000
+      internalID: -5484411905902102459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_25
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 325
+        width: 53
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d88657b84b151f30800000000000000
+      internalID: 4545569398027880659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_26
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 325
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1a8f4c7a76c9760800000000000000
+      internalID: 7465956252535267831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_27
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 325
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53b72fc268727050800000000000000
+      internalID: 5796828036156863326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_28
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 325
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcf1a9ff599bded0800000000000000
+      internalID: -2388146539900830499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_29
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 261
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b83ef4d58f6d4010800000000000000
+      internalID: 1174717698408331449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_30
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 261
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4c6dc0ab4f95580800000000000000
+      internalID: -8837763713821391676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_31
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 261
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5f991d532fc5190800000000000000
+      internalID: -7972230927388904008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_32
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 261
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3db87f3d081e0920800000000000000
+      internalID: 2958328450407513406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_33
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 258
+        width: 53
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aeefd3b7de913e20800000000000000
+      internalID: 3328616248876461737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_34
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 258
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757ced6b93af00a40800000000000000
+      internalID: 5332537084594800471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_35
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 258
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf22f2f13dbe51e00800000000000000
+      internalID: 1014976583035724540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_36
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 258
+        width: 44
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32188b3600cd54b90800000000000000
+      internalID: -7258153330206539485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_37
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 260
+        width: 27
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7923902888e4400800000000000000
+      internalID: 310335516416579521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_38
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 205
+        width: 26
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390581437277ef360800000000000000
+      internalID: 7205327464100810899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_39
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 221
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a361f9ed1757660800000000000000
+      internalID: 7382932365109508741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_40
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 238
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a727da112ceecd770800000000000000
+      internalID: 8637040702677414522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_41
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 207
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef80aece43d14beb0800000000000000
+      internalID: -4705103597545060098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_42
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 194
+        width: 41
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99aba35aa53616f50800000000000000
+      internalID: 6872883747314383513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_43
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 194
+        width: 41
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a66be339f561af20800000000000000
+      internalID: 3432136512025355941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_44
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 193
+        width: 35
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72344a51ed74f84a0800000000000000
+      internalID: -6588968710648347865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_45
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 128
+        width: 30
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e8911f20e537b50800000000000000
+      internalID: 6589714046501097038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_46
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 130
+        width: 32
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80a472dc7540c340800000000000000
+      internalID: 4881978398478737549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_47
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 130
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915e19c38ecab35b0800000000000000
+      internalID: -5387522415770082023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_48
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 159
+        width: 39
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce1151e54da86a10800000000000000
+      internalID: 1902961358208573125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_49
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 159
+        width: 39
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd00038fc34e63b0800000000000000
+      internalID: -5517397934947168815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_50
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 146
+        width: 39
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8bfa132d3bfc6c0800000000000000
+      internalID: -4120877418662610760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_51
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 128
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc749fd9dafd20310800000000000000
+      internalID: 1369903173446748109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_52
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 128
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ee847447a61ae90800000000000000
+      internalID: -7016209696821809658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_53
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 128
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334ae50b8db5ee390800000000000000
+      internalID: -7787185719446952909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_54
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 128
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55019355378327ae0800000000000000
+      internalID: -1553116853487202219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_55
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 128
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d94aed191963250800000000000000
+      internalID: 5924082415544081713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_56
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 128
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c11b35b0d4b6ae20800000000000000
+      internalID: 3361572980365398473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_57
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 130
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0433393b22d692380800000000000000
+      internalID: -8995538784886770880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_58
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 128
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3034bed2348c8020800000000000000
+      internalID: 2345394859972767806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_59
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 128
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f509f4e3de20ef660800000000000000
+      internalID: 7421372453929062495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_60
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 128
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e4afb469439f0d0800000000000000
+      internalID: -3388619424495153658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_61
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 95
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8d09e50572ed400800000000000000
+      internalID: 350761047118895344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_62
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 82
+        width: 39
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f95a867bd63c54a0800000000000000
+      internalID: -6603342637417473545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_63
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 95
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529869570b10b8b70800000000000000
+      internalID: 8902210945826588965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_64
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 82
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f20f6ca2a134250800000000000000
+      internalID: 5927610305578282791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_65
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 95
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5217021ee6b55da0800000000000000
+      internalID: -5956653798506687909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_66
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 82
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8a74a8533db2b90800000000000000
+      internalID: -7265481346925483848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_67
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 82
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ffbfec7a117206c0800000000000000
+      internalID: -4178653145667223568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_68
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 65
+        width: 76
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d961e236d5e0920800000000000000
+      internalID: 2958404685785374051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_69
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 65
+        width: 77
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d589e74d004b160b0800000000000000
+      internalID: -5737106534635235235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_70
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 65
+        width: 74
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a667eeeb9bf8adbe0800000000000000
+      internalID: -1451689901938542998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_71
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1
+        width: 65
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d447b1a3e1e46cf30800000000000000
+      internalID: 4595446361509033037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_72
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1
+        width: 53
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4303f2d81e431130800000000000000
+      internalID: 3536256000941294410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_73
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4da1a22a0d545ca0800000000000000
+      internalID: -6029091703030174390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_74
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 3
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6740fe18de77b00e0800000000000000
+      internalID: -2302614922498997130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fx-slash2-ember_75
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 6
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be665b43ea02ede0800000000000000
+      internalID: -1305468970646212939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fx-slash2-ember_0: -6981282069896829655
+      fx-slash2-ember_1: -8405336592411824573
+      fx-slash2-ember_10: -8166602867056212245
+      fx-slash2-ember_11: -344720275486409810
+      fx-slash2-ember_12: 9117954705072368594
+      fx-slash2-ember_13: 6591766898053304589
+      fx-slash2-ember_14: -732925634408334927
+      fx-slash2-ember_15: 4331879337527274107
+      fx-slash2-ember_16: 7174227622555068097
+      fx-slash2-ember_17: -3913179197169043387
+      fx-slash2-ember_18: -1661714994602242536
+      fx-slash2-ember_19: 6498437373554087724
+      fx-slash2-ember_2: 2801326400429111421
+      fx-slash2-ember_20: -5464541540243941704
+      fx-slash2-ember_21: 4545522425561889784
+      fx-slash2-ember_22: -263357120335339517
+      fx-slash2-ember_23: 4303688951009069045
+      fx-slash2-ember_24: -5484411905902102459
+      fx-slash2-ember_25: 4545569398027880659
+      fx-slash2-ember_26: 7465956252535267831
+      fx-slash2-ember_27: 5796828036156863326
+      fx-slash2-ember_28: -2388146539900830499
+      fx-slash2-ember_29: 1174717698408331449
+      fx-slash2-ember_3: 4475163043918560269
+      fx-slash2-ember_30: -8837763713821391676
+      fx-slash2-ember_31: -7972230927388904008
+      fx-slash2-ember_32: 2958328450407513406
+      fx-slash2-ember_33: 3328616248876461737
+      fx-slash2-ember_34: 5332537084594800471
+      fx-slash2-ember_35: 1014976583035724540
+      fx-slash2-ember_36: -7258153330206539485
+      fx-slash2-ember_37: 310335516416579521
+      fx-slash2-ember_38: 7205327464100810899
+      fx-slash2-ember_39: 7382932365109508741
+      fx-slash2-ember_4: -5363915182020451845
+      fx-slash2-ember_40: 8637040702677414522
+      fx-slash2-ember_41: -4705103597545060098
+      fx-slash2-ember_42: 6872883747314383513
+      fx-slash2-ember_43: 3432136512025355941
+      fx-slash2-ember_44: -6588968710648347865
+      fx-slash2-ember_45: 6589714046501097038
+      fx-slash2-ember_46: 4881978398478737549
+      fx-slash2-ember_47: -5387522415770082023
+      fx-slash2-ember_48: 1902961358208573125
+      fx-slash2-ember_49: -5517397934947168815
+      fx-slash2-ember_5: 5591544631994991823
+      fx-slash2-ember_50: -4120877418662610760
+      fx-slash2-ember_51: 1369903173446748109
+      fx-slash2-ember_52: -7016209696821809658
+      fx-slash2-ember_53: -7787185719446952909
+      fx-slash2-ember_54: -1553116853487202219
+      fx-slash2-ember_55: 5924082415544081713
+      fx-slash2-ember_56: 3361572980365398473
+      fx-slash2-ember_57: -8995538784886770880
+      fx-slash2-ember_58: 2345394859972767806
+      fx-slash2-ember_59: 7421372453929062495
+      fx-slash2-ember_6: -7987608839307037355
+      fx-slash2-ember_60: -3388619424495153658
+      fx-slash2-ember_61: 350761047118895344
+      fx-slash2-ember_62: -6603342637417473545
+      fx-slash2-ember_63: 8902210945826588965
+      fx-slash2-ember_64: 5927610305578282791
+      fx-slash2-ember_65: -5956653798506687909
+      fx-slash2-ember_66: -7265481346925483848
+      fx-slash2-ember_67: -4178653145667223568
+      fx-slash2-ember_68: 2958404685785374051
+      fx-slash2-ember_69: -5737106534635235235
+      fx-slash2-ember_7: 2979037478711749482
+      fx-slash2-ember_70: -1451689901938542998
+      fx-slash2-ember_71: 4595446361509033037
+      fx-slash2-ember_72: 3536256000941294410
+      fx-slash2-ember_73: -6029091703030174390
+      fx-slash2-ember_74: -2302614922498997130
+      fx-slash2-ember_75: -1305468970646212939
+      fx-slash2-ember_8: 7600598307506570870
+      fx-slash2-ember_9: -4706993384031259069
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
