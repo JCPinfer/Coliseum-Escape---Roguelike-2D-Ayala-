@@ -15,6 +15,13 @@ public class JugadorController : MonoBehaviour
     [SerializeField] private float duracionAtaque1 = 0.5f;   // Igual que el clip Attack01.
     [SerializeField] private float duracionAtaque2 = 0.7f;   // Igual que el clip Attack02.
     [SerializeField] private float duracionHerido = 0.3f;    // Igual que el clip Hurt.
+    [SerializeField] private float velocidadParpadeo = 0.1f;
+
+    [Header("Ataque 2 (golpe al suelo)")]
+    [SerializeField] private Vector2 desplazamientoAtaque2 = Vector2.zero;   // Centro del golpe: 0 = encima del soldado.
+    [SerializeField] private float radioAtaque2 = 1.6f;                      // Tamaño del golpe.
+    [SerializeField] private float cooldownAtaque2 = 3f;                     // Segundos hasta poder repetirlo.
+
     #endregion
 
     #region Variables
@@ -29,6 +36,10 @@ public class JugadorController : MonoBehaviour
     private int danioActual;             // Daño del ataque en curso.
 
     private InteractuarController interactuar;
+    private Coroutine parpadeo; 
+
+    private float siguienteAtaque2;      // Momento en que podrá volver a usarlo.
+    private bool ataque2Activo;          // True si el golpe en curso es el 2.
     #endregion
 
     private void Awake()                 // Guardamos referencias.
@@ -74,6 +85,7 @@ public class JugadorController : MonoBehaviour
         interactuarAction.action.Disable();
 
         StopAllCoroutines();             // Cancela bloqueos pendientes.
+        RestaurarSprite();   
         ocupado = false;
         movimiento = Vector2.zero;
         rb.linearVelocity = Vector2.zero;
@@ -101,12 +113,16 @@ public class JugadorController : MonoBehaviour
 
     private void AtacarBasico1(InputAction.CallbackContext context)
     {
-        Atacar("ataque1", danioAtaque1, duracionAtaque1);
+        Atacar("ataque1", danioAtaque1, duracionAtaque1, false);     // false = no es el ataque 2.
     }
 
     private void AtacarBasico2(InputAction.CallbackContext context)
     {
-        Atacar("ataque2", danioAtaque2, duracionAtaque2);
+        if (Time.time < siguienteAtaque2) return;                    
+
+        // Atacar devuelve true solo si el ataque ha empezado de verdad.
+        if (Atacar("ataque2", danioAtaque2, duracionAtaque2, true))
+            siguienteAtaque2 = Time.time + cooldownAtaque2;          
     }
 
     private void Interactuar(InputAction.CallbackContext context)
@@ -117,19 +133,24 @@ public class JugadorController : MonoBehaviour
         interactuar.Interactuar();
     }
 
-    private void Atacar(string parametro, int danio, float duracion)
+    private bool Atacar(string parametro, int danio, float duracion, bool esAtaque2)
     {
-        if (ocupado) return;                    // Evita machacar el botón.
-        danioActual = danio;                    // Lo usará EventoGolpe.
-        animator.SetTrigger(parametro);         // Lanza la animación.
+        if (ocupado) return false;             
+
+        danioActual = danio;                   
+        ataque2Activo = esAtaque2;              
+        animator.SetTrigger(parametro);         
         bloqueo = StartCoroutine(Bloquear(duracion));
+        return true;                            
     }
 
     // Lo llaman los Animation Events de Attack01 y Attack02.
     public void EventoGolpe()
     {
         if (!enabled) return;                   // Muerto no pega.
-        golpe.AplicarDanio(danioActual);
+
+        if (ataque2Activo) golpe.AplicarDanio(danioActual, desplazamientoAtaque2, radioAtaque2);
+        else golpe.AplicarDanio(danioActual);   // Golpe normal.
     }
 
     private IEnumerator Bloquear(float duracion)
@@ -146,6 +167,33 @@ public class JugadorController : MonoBehaviour
         animator.ResetTrigger("ataque2");
         animator.SetTrigger("hurt");
         bloqueo = StartCoroutine(Bloquear(duracionHerido));
+        if (parpadeo != null) StopCoroutine(parpadeo); 
+        parpadeo = StartCoroutine(Parpadear(vida.DuracionInvulnerabilidad));
+    }
+
+    private IEnumerator Parpadear(float duracion)
+    {
+        float fin = Time.time + duracion;                     
+        WaitForSeconds pausa = new WaitForSeconds(velocidadParpadeo);  
+        bool transparente = false;                              // Empieza visible.
+
+        while (Time.time < fin)                                 
+        {
+            transparente = !transparente;                       
+            Color color = spriteRenderer.color;                
+            color.a = transparente ? 0.3f : 1f;                 
+            spriteRenderer.color = color;                       
+            yield return pausa;                                
+        }
+
+        RestaurarSprite();                                      
+    }
+
+    private void RestaurarSprite()
+    {
+        Color color = spriteRenderer.color;
+        color.a = 1f;                                           
+        spriteRenderer.color = color;
     }
 
     private void AlMorir()
@@ -156,5 +204,11 @@ public class JugadorController : MonoBehaviour
         animator.ResetTrigger("ataque2");
         animator.ResetTrigger("hurt");
         animator.SetTrigger("death");           // No destruimos al jugador: se queda caído.
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.magenta;                                          
+        Gizmos.DrawWireSphere(transform.position + (Vector3)desplazamientoAtaque2, radioAtaque2);
     }
 }

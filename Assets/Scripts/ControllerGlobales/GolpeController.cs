@@ -12,38 +12,41 @@ public class GolpeController : MonoBehaviour
     private readonly List<Collider2D> resultados = new List<Collider2D>();
     private readonly HashSet<VidaController> golpeados = new HashSet<VidaController>();
 
+    // El golpe normal de siempre
     public void AplicarDanio(int danio)
     {
-        ContactFilter2D filtro = new ContactFilter2D(); // Reglas de la búsqueda.
-        filtro.SetLayerMask(objetivos);                 // Solo estas capas.
-        filtro.useTriggers = true;                      // Incluye colliders con Is Trigger.
+        AplicarDanio(danio, desplazamiento, radio);      
+    }
 
-        // Rellena "resultados" y devuelve cuántos ha encontrado.
-        int cantidad = Physics2D.OverlapCircle(CentroGolpe(), radio, filtro, resultados);
+    public void AplicarDanio(int danio, Vector2 desplazamientoGolpe, float radioGolpe)
+    {
+        ContactFilter2D filtro = new ContactFilter2D();      // Reglas de la búsqueda.
+        filtro.SetLayerMask(objetivos);                      // Solo estas capas.
+        filtro.useTriggers = true;                           // Incluye colliders con Is Trigger.
 
-        golpeados.Clear();                              // Olvidamos el golpe anterior.
+        int cantidad = Physics2D.OverlapCircle(CentroGolpe(desplazamientoGolpe), radioGolpe, filtro, resultados);
 
-        for (int i = 0; i < cantidad; i++)              // Recorremos lo encontrado.
+        golpeados.Clear();                                   // Olvidamos el golpe anterior.
+
+        for (int i = 0; i < cantidad; i++)
         {
-            // Busca Vida en ese objeto o en sus padres.
             VidaController vida = resultados[i].GetComponentInParent<VidaController>();
-
-            // Add devuelve false si ya estaba: así dos colliders no cuentan como dos golpes.
             if (vida != null && golpeados.Add(vida)) vida.RecibirDanio(danio);
         }
     }
 
-    private Vector2 CentroGolpe()
+    // Ahora recibe el desplazamiento base que debe usar.
+    private Vector2 CentroGolpe(Vector2 desplazamientoBase)
     {
-        Vector2 offset = desplazamiento;                             // Copia del desplazamiento.
-        if (GetComponent<SpriteRenderer>().flipX) offset.x = -offset.x; // Si mira a la izquierda, se invierte.
-        return (Vector2)transform.position + offset;                 // Posición final en el mundo.
+        Vector2 offset = desplazamientoBase;                                  
+        if (GetComponent<SpriteRenderer>().flipX) offset.x = -offset.x;       // Si mira a la izquierda, se invierte.
+        return (Vector2)transform.position + offset;
     }
 
     private void OnDrawGizmosSelected()        // Dibujo de ayuda en la vista Scene.
     {
         Gizmos.color = Color.cyan;
-        Gizmos.DrawWireSphere(CentroGolpe(), radio);
+        Gizmos.DrawWireSphere(CentroGolpe(desplazamiento), radio);
     }
 
 }
