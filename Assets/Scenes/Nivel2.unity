@@ -2370,6 +2370,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6116189406289069409, guid: adbbf2408c4a3f34380435dff2d2e0df, type: 3}
   m_PrefabInstance: {fileID: 331745353}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &331745355 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 795832372647213252, guid: adbbf2408c4a3f34380435dff2d2e0df, type: 3}
+  m_PrefabInstance: {fileID: 331745353}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1548939342}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bf4e6f0091f1d24ab8b0617eb5bdd08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VidaController
 --- !u!1001 &344264523
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2792,6 +2803,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1115551574835708775, guid: 2f18e2374952c564591c567a1b111a19, type: 3}
+      propertyPath: vidaJefe
+      value: 
+      objectReference: {fileID: 331745355}
+    - target: {fileID: 1115551574835708775, guid: 2f18e2374952c564591c567a1b111a19, type: 3}
+      propertyPath: musicasAParar.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1115551574835708775, guid: 2f18e2374952c564591c567a1b111a19, type: 3}
+      propertyPath: 'musicasAParar.Array.data[0]'
+      value: 
+      objectReference: {fileID: 36776220}
     - target: {fileID: 6389994239270817833, guid: 2f18e2374952c564591c567a1b111a19, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -2875,6 +2898,10 @@ PrefabInstance:
     - target: {fileID: 8153386464454496640, guid: 2f18e2374952c564591c567a1b111a19, type: 3}
       propertyPath: m_Name
       value: Victoria
+      objectReference: {fileID: 0}
+    - target: {fileID: 8153386464454496640, guid: 2f18e2374952c564591c567a1b111a19, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6737,11 +6764,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2593091624470669234, guid: 072618caa14f67b40acd49ec459e3e24, type: 3}
   m_PrefabInstance: {fileID: 1190478664}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1035504722 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8153386464454496640, guid: 2f18e2374952c564591c567a1b111a19, type: 3}
-  m_PrefabInstance: {fileID: 381548528}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1071573458
 GameObject:
   m_ObjectHideFlags: 0
@@ -8286,7 +8308,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 0.5
+  m_Volume: 0.25
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -10505,8 +10527,6 @@ MonoBehaviour:
   triggerJefe: {fileID: 1071573458}
   clipMusicaJefe: {fileID: 8300000, guid: 06f4801cb215f8248854839a5a7a8109, type: 3}
   sourceMusicaJefe: {fileID: 36776220}
-  pantallaVictoria: {fileID: 1035504722}
-  clipMusicaVictoria: {fileID: 0}
 --- !u!1001 &1727088781
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10595,17 +10615,21 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3609107365269441455, guid: 37812b24758538040b2a67f856280041, type: 3}
+      propertyPath: espera
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3609107365269441455, guid: 37812b24758538040b2a67f856280041, type: 3}
+      propertyPath: musicasAParar.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3609107365269441455, guid: 37812b24758538040b2a67f856280041, type: 3}
+      propertyPath: 'musicasAParar.Array.data[0]'
+      value: 
+      objectReference: {fileID: 36776220}
     - target: {fileID: 5093247243676151322, guid: 37812b24758538040b2a67f856280041, type: 3}
       propertyPath: m_Name
       value: GameOver
-      objectReference: {fileID: 0}
-    - target: {fileID: 5093247243676151322, guid: 37812b24758538040b2a67f856280041, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7771648143694802576, guid: 37812b24758538040b2a67f856280041, type: 3}
-      propertyPath: m_SortingOrder
-      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

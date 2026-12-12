@@ -36556,6 +36556,14 @@ PrefabInstance:
       propertyPath: espera
       value: 4.5
       objectReference: {fileID: 0}
+    - target: {fileID: 3609107365269441455, guid: 37812b24758538040b2a67f856280041, type: 3}
+      propertyPath: musicasAParar.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3609107365269441455, guid: 37812b24758538040b2a67f856280041, type: 3}
+      propertyPath: 'musicasAParar.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1581777755}
     - target: {fileID: 5093247243676151322, guid: 37812b24758538040b2a67f856280041, type: 3}
       propertyPath: m_Name
       value: GameOver
@@ -38259,7 +38267,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 0.5
+  m_Volume: 0.25
   m_Pitch: 1
   Loop: 0
   Mute: 0

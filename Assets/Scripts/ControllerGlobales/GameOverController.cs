@@ -6,6 +6,8 @@ public class GameOverController : MonoBehaviour
 {
     [SerializeField] private GameObject panel;        
     [SerializeField] private float espera = 3f;  
+    [SerializeField] private AudioSource musicaPantalla;
+    [SerializeField] private AudioSource[] musicasAParar;
 
     private VidaController vidaJugador;          
 
@@ -33,6 +35,8 @@ public class GameOverController : MonoBehaviour
     private IEnumerator Reiniciar()
     {
         panel.SetActive(true);                        // Muestra el cartel.
+        foreach (AudioSource fuente in musicasAParar) fuente.Stop();   // Corta cada música del nivel.
+        if (musicaPantalla != null) musicaPantalla.Play();             // Suena la canción de Game Over.
         yield return new WaitForSeconds(espera);      // Espera 3 s sin congelar el juego.
 
         // Vuelve a cargar la escena en la que estamos, sea Nivel1 o Nivel2.

@@ -266,6 +266,10 @@ MonoBehaviour:
   duracionAtaque1: 0.5
   duracionAtaque2: 0.7
   duracionHerido: 0.3
+  velocidadParpadeo: 0.1
+  desplazamientoAtaque2: {x: 0.8, y: 0}
+  radioAtaque2: 1.2
+  cooldownAtaque2: 3
 --- !u!114 &1324379887140671614
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -279,6 +283,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VidaController
   vidaMaxima: 100
+  duracionInvulnerabilidad: 1.5
 --- !u!114 &1308655314890663817
 MonoBehaviour:
   m_ObjectHideFlags: 0
