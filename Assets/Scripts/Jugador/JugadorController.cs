@@ -26,7 +26,9 @@ public class JugadorController : MonoBehaviour
     [SerializeField] private GameObject efectoAtaque2;   // Prefab con SpriteRenderer + Animator.
     [SerializeField] private float duracionEfectoAtaque2 = 0.7f;   // Igual que el clip del efecto.
 
-
+    [Header("Sonidos")]
+    [SerializeField] private AudioClip sonidoAtaque1;   
+    [SerializeField] private AudioClip sonidoAtaque2;
     public event System.Action<float> Ataque2Usado;
 
     #endregion
@@ -47,6 +49,7 @@ public class JugadorController : MonoBehaviour
 
     private float siguienteAtaque2;      // Momento en que podrá volver a usarlo.
     private bool ataque2Activo;          // True si el golpe en curso es el 2.
+    private AudioSource audioSource;
     #endregion
 
     private void Awake()                 // Guardamos referencias.
@@ -56,7 +59,7 @@ public class JugadorController : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         vida = GetComponent<VidaController>();
         golpe = GetComponent<GolpeController>();
-
+        audioSource = GetComponent<AudioSource>();
         interactuar = GetComponent<InteractuarController>();
     }
 
@@ -120,7 +123,7 @@ public class JugadorController : MonoBehaviour
 
     private void AtacarBasico1(InputAction.CallbackContext context)
     {
-        Atacar("ataque1", danioAtaque1, duracionAtaque1, false);     // false = no es el ataque 2.
+        Atacar("ataque1", danioAtaque1, duracionAtaque1, false, sonidoAtaque1);     // false = no es el ataque 2.
     }
 
     private void AtacarBasico2(InputAction.CallbackContext context)
@@ -128,7 +131,7 @@ public class JugadorController : MonoBehaviour
         if (Time.time < siguienteAtaque2) return;                    
 
         // Atacar devuelve true solo si el ataque ha empezado de verdad.
-        if (Atacar("ataque2", danioAtaque2, duracionAtaque2, true))
+        if (Atacar("ataque2", danioAtaque2, duracionAtaque2, true, sonidoAtaque2))
             siguienteAtaque2 = Time.time + cooldownAtaque2;        
             Ataque2Usado?.Invoke(cooldownAtaque2);   
     }
@@ -141,13 +144,14 @@ public class JugadorController : MonoBehaviour
         interactuar.Interactuar();
     }
 
-    private bool Atacar(string parametro, int danio, float duracion, bool esAtaque2)
+    private bool Atacar(string parametro, int danio, float duracion, bool esAtaque2, AudioClip sonido)
     {
         if (ocupado) return false;             
 
         danioActual = danio;                   
         ataque2Activo = esAtaque2;              
-        animator.SetTrigger(parametro);         
+        animator.SetTrigger(parametro); 
+        if (sonido != null) audioSource.PlayOneShot(sonido);          
         bloqueo = StartCoroutine(Bloquear(duracion));
         return true;                            
     }

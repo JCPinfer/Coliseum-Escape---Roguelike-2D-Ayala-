@@ -5,6 +5,7 @@ public class PocionController : MonoBehaviour
     [Header("Curación")]
     [SerializeField] private int cantidadCura = 25;
     [SerializeField] private float radioDeteccion = 0.5f;
+    [SerializeField] private AudioClip sonidoCura;
 
     void FixedUpdate()
     {
@@ -12,7 +13,10 @@ public class PocionController : MonoBehaviour
         if (vidaJugador == null) return;
 
         if (!vidaJugador.Curar(cantidadCura)) return;    // Vida llena: la poción se queda en el mapa.
-
+        
+        if (sonidoCura != null)
+            AudioSource.PlayClipAtPoint(sonidoCura, Camera.main.transform.position);
+        
         gameObject.SetActive(false); // Despawn completo, igual que las llaves.
     }
 
