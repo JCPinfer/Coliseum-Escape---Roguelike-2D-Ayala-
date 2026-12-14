@@ -275,6 +275,9 @@ MonoBehaviour:
   duracionEfectoAtaque2: 0.4
   sonidoAtaque1: {fileID: 8300000, guid: 2c360df1c805f64478f61a4111025f1a, type: 3}
   sonidoAtaque2: {fileID: 8300000, guid: 80c0e9b573e4aeb40825f8a37058c3cd, type: 3}
+  sonidoPasos: {fileID: 8300000, guid: 5a3433b20e7149748b09ff7e9a3374f5, type: 3}
+  volumenPasos: 0.5
+  intervaloPasos: 1
 --- !u!114 &1324379887140671614
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -336,7 +339,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.35
   m_Pitch: 1
   Loop: 0
   Mute: 0
