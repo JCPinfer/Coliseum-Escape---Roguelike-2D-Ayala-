@@ -241,6 +241,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CofreController
   pocion: {fileID: 4283772301234551503, guid: 673d1d3a2f596a248826850060eb2518, type: 3}
   duracionApertura: 0.6
+  sonidoApertura: {fileID: 8300000, guid: 409cdb16d7ebd9a4c9aa421384517974, type: 3}
 --- !u!61 &3120253039809048839
 BoxCollider2D:
   m_ObjectHideFlags: 0
